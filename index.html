@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luventia – Modern Lifestyle Select Shop</title>
+  <!-- Import Google Fonts for elegant typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header with navigation -->
+  <header class="site-header">
+    <div class="container">
+      <a href="#" class="logo">LUVENTIA</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#shop">SHOP</a></li>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#lookbook">LOOKBOOK</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero section -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <p class="subtitle">루벤티아</p>
+      <h1>LUVENTIA</h1>
+      <p class="tagline">Modern Lifestyle Select Shop</p>
+      <a href="#shop" class="btn">SHOP NOW</a>
+    </div>
+  </section>
+
+  <!-- Placeholder sections for further development -->
+  <section id="shop" class="section">
+    <div class="container">
+      <h2>Shop</h2>
+      <p>제품 카테고리별로 구성될 섹션입니다.</p>
+    </div>
+  </section>
+
+  <section id="about" class="section dark">
+    <div class="container">
+      <h2>About</h2>
+      <p>루벤티아의 브랜드 스토리와 철학을 소개하는 공간입니다.</p>
+    </div>
+  </section>
+
+  <section id="lookbook" class="section">
+    <div class="container">
+      <h2>Lookbook</h2>
+      <p>스타일링 팁과 시즌 룩북을 배치할 영역입니다.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section dark">
+    <div class="container">
+      <h2>Contact</h2>
+      <p>문의 정보와 연락처를 안내하는 공간입니다.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Luventia. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Simple script to set current year in footer -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Add scroll effect to header: change background when scrolled
+    const header = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 30) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+  </script>
+</body>
+</html>
